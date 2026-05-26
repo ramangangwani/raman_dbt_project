@@ -1,0 +1,1 @@
+# Enforce consistent LF line endings for repository text files\n* text=auto\n*.py text eol=lf\n*.sql text eol=lf\n*.yml text eol=lf\n*.yaml text eol=lf\n*.md text eol=lf\n*.txt text eol=lf\n
