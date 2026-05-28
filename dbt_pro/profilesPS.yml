@@ -1,0 +1,23 @@
+dbt_pro:
+   outputs:
+    dev:
+      dataset: staging
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      location: US
+      method: oauth
+      priority: interactive
+      project: source-496808
+      threads: 1
+      type: bigquery
+    prod:
+        dataset: staging
+        job_execution_timeout_seconds: 300
+        job_retries: 1
+        location: US
+        method: oauth
+        priority: interactive
+        project: prod-99667
+        threads: 1
+        type: bigquery   
+   target: dev
