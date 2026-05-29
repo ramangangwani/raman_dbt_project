@@ -38,6 +38,9 @@ models:
     Silver:
       +materialized: table
       +schema: silver
+    Gold:
+      +materialized: table
+      +schema: gold
 
 seeds:
   dbt_pro:

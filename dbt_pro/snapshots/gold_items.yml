@@ -1,0 +1,11 @@
+snapshots:
+  - name: gold_items
+    relation: ref('source_gold_items')
+    description:  markdown_string
+    config:
+      database: '{{ target.project }}'
+      schema: gold
+      strategy: timestamp
+      unique_key: id
+      updated_at: UpdateDate
+      dbt_valid_to_current: "TIMESTAMP('9999-12-31 00:00:00')"

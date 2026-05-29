@@ -1,6 +1,6 @@
 sources:
   - name: source
-    database: source-496808
+    database: '{{ target.project }}'
     schema: source
     tables:
       - name: fact_sales
@@ -9,3 +9,4 @@ sources:
       - name: dim_store
       - name: dim_product
       - name: dim_customer
+      - name: items
